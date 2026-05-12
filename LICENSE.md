@@ -1,4 +1,4 @@
-#  
+#  aura ascension stealth Script offers the most advanced aura ascension Script, with one-hit kill and auto-upgrade. Perfect for dominating any match.
 
 
 
